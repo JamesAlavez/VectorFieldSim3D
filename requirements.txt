@@ -1,0 +1,9 @@
+opencv-contrib-python>=4.8    # incluye el módulo ArUco
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+pillow>=10.0
+reportlab>=4.0               # PDF de patrones de calibración
+pytest>=7.0                  # pruebas unitarias
+# opcional: malla 3D del campo en la GUI
+# pyvista>=0.42

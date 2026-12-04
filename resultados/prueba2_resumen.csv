@@ -1,0 +1,9 @@
+magnitud,valor,unidad,nota
+largo L (cinta),0.595,m,punto de apoyo al centro de la pelota (±0.005 m)
+periodo T,1.597,s,regresión de 11 cruces por el centro (9 periodos: media 1.593 s; desv. 0.028 s)
+semiamplitud horizontal,0.368,m,modo plano corregido por paralaje (pelota ~0.12 m delante de la pared)
+amplitud angular theta0,38.2,grados,arcsen(A/L)
+g sin corrección de amplitud,9.21,m/s2,4·pi²·L/T²
+g con corrección de amplitud,9.74,m/s2,"T = 2·pi·sqrt(L/g)·(1 + theta0²/16 + 11·theta0⁴/3072)"
+incertidumbre de g,0.17,m/s2,"L ±0.08, T ±0.11, amplitud ±0.09 (combinadas)"
+error frente a 9.78,-0.4,%,g local aproximada en Tuxtepec (latitud 18°)

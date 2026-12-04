@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Calibración y grabaciones locales (cada equipo genera las suyas)
+/calibration.json
+/calibration_*.json
+/*.mp4
+/*_tiempos.csv
+/calibracion_plano.jpg
+/vistas_lente/
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
